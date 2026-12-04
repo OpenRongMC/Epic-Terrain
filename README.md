@@ -3,6 +3,13 @@
 简体中文 · [English](./README.en.md)
 
 
+
+> [!NOTE]
+> **非官方第三方移植与来源声明**：本仓库是由 **OpenRongMC** 维护的 Minecraft **26.3 Fabric** 非官方移植版，基于上游项目 **[史诗地形 (Epic Terrain)](https://github.com/wonderfulaichen/Epic-Terrain)** 二次适配（修改日期：2026-11 / 2026-12）。
+> - **源项目仓库**：[https://github.com/wonderfulaichen/Epic-Terrain](https://github.com/wonderfulaichen/Epic-Terrain)
+> - **源项目作者**：wonderfulAi_Chen (wonderfulaichen)
+> - **开源协议**：完整保留上游 **[MIT 协议](./LICENSE-UPSTREAM-MIT)** 与原作者版权声明；OpenRongMC 移植版整体按 [GNU GPL-3.0](./LICENSE) 公开发布。
+
 基于 [wonderfulaichen/Epic-Terrain](https://github.com/wonderfulaichen/Epic-Terrain) 的 `versions/1.20.5-1.21.4`（v0.1.4）移植到 **Minecraft 26.3**。
 
 ## 本套包含什么

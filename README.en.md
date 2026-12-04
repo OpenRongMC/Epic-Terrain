@@ -3,6 +3,13 @@
 [简体中文](./README.md) · English
 
 
+
+> [!NOTE]
+> **Unofficial Third-Party Port / Attribution**: This repository is an unofficial Minecraft **26.3 Fabric** port maintained by **OpenRongMC**, adapted from **[Epic Terrain](https://github.com/wonderfulaichen/Epic-Terrain)** (modified: 2026-11 / 2026-12).
+> - **Original Repository**: [https://github.com/wonderfulaichen/Epic-Terrain](https://github.com/wonderfulaichen/Epic-Terrain)
+> - **Original Authors**: wonderfulAi_Chen (wonderfulaichen)
+> - **License**: Preserves the upstream **[MIT License](./LICENSE-UPSTREAM-MIT)** and original copyright notice; the OpenRongMC port distribution is published under [GNU GPL-3.0](./LICENSE).
+
 Epic Terrain shapes the Overworld with stepped riverbeds, waterfalls and sharper elevation changes. This version comes from [wonderfulaichen’s Epic Terrain](https://github.com/wonderfulaichen/Epic-Terrain) and retains the waterfall terrain rules.
 
 ## Terrain and biome compatibility
